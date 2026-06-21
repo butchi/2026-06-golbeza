@@ -1,0 +1,11 @@
+{
+  "name": "2026-06-golbeza",
+  "version": "0.1.0",
+  "description": "Sheet Application for Mathematical Research Project.",
+  "license": "MIT",
+  "author": "IWABUCHI Yuki butchi",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
